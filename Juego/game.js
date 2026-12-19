@@ -52,6 +52,11 @@ const EPISODE_URLS = {
  38: "https://youtu.be/IMMus8PlTyc",
  39: "https://youtu.be/lDv7RCvTC9o",
  40: "https://youtu.be/eMhPVaYzvsI",
+ 
+ 41: "https://youtu.be/sZDiN3--j8I",
+ 42: "https://youtu.be/H3PRHpNC1lQ",
+ 43: "https://youtu.be/L2q6iJ9tDMQ",
+ 44: "https://youtu.be/JbcK-IWgiUQ",
 
 };
 
@@ -219,22 +224,22 @@ const houses = [
       q(40, "Ética y futuro", "¿Por qué importa la ética en IA?", "Porque los modelos pueden afectar personas y decisiones reales", ["Porque hace que el código sea más corto", "Porque elimina la necesidad de datos", "Porque todos los resultados son perfectos"], "La IA debe considerar impacto, sesgo, transparencia y responsabilidad."),
     ]
   },
-  {
-    id: 11,
-    name: "Casa de la Mirada Artificial",
-    chapter: "11 · Visión por Computadora",
-    guardian: "Promethia, Forjadora de Prompts",
-    enemy: "Alucinación Dorada",
-    badge: "Insignia Generativa",
-    artifact: "Pluma del Prompt",
-    story: "El conocimiento comienza a generar nuevas respuestas, textos, ideas y soluciones. Pero el poder generativo debe usarse con verificación, contexto y propósito.",
-    missions: [
-      q(41, "LLMs", "¿Qué es un LLM?", "Un modelo de lenguaje grande entrenado con grandes volúmenes de texto", ["Una tabla pequeña", "Un cable de red", "Una consulta SQL simple"], "Los LLMs trabajan con lenguaje y patrones aprendidos desde texto."),
-      q(42, "Prompting", "¿Qué mejora un buen prompt?", "Claridad del contexto, tarea y formato esperado", ["El brillo del monitor", "La velocidad del mouse", "El tamaño de la silla"], "Un prompt claro reduce ambigüedad y mejora resultados."),
-      q(43, "RAG", "¿Para qué se usa RAG?", "Para combinar generación con recuperación de información", ["Para borrar documentos", "Para crear índices sin texto", "Para entrenar sin fuentes"], "RAG permite responder usando fuentes o documentos relevantes."),
-      q(44, "Validación", "¿Qué debe hacerse con respuestas de IA generativa?", "Verificarlas antes de usarlas en decisiones importantes", ["Creerlas siempre", "Publicarlas sin leer", "Ignorar las fuentes"], "Los modelos pueden equivocarse o inventar detalles."),
-    ]
-  },
+{
+  id: 11,
+  name: "Casa de la Mirada Artificial",
+  chapter: "11 · Visión por Computadora",
+  guardian: "Optia, Guardiana de los Píxeles",
+  enemy: "Espectro del Desenfoque",
+  badge: "Insignia de Visión Artificial",
+  artifact: "Lente de los Mil Píxeles",
+  story: "Una niebla de sombras y desenfoque oculta los secretos de esta casa. Para despejarla, deberás procesar imágenes, localizar objetos, separar regiones, extraer texto y detectar rostros, revisando cada resultado antes de confiar en él.",
+  missions: [
+    q(41, "Imágenes y OpenCV", "¿Cómo representa una imagen digital una computadora?", "Como una matriz de valores que representan píxeles y canales de color", ["Como una lista de nombres de objetos", "Como un párrafo que describe la escena", "Como una consulta SQL"], "OpenCV permite trabajar con los píxeles de una imagen para cambiar colores, aplicar filtros y detectar bordes."),
+    q(42, "Detección y segmentación", "¿Qué diferencia hay entre detectar y segmentar un objeto?", "La detección lo localiza con una caja y la segmentación delimita sus píxeles", ["La detección extrae texto y la segmentación reproduce audio", "Ambas tareas solo cambian el tamaño de la imagen", "La segmentación siempre devuelve únicamente una caja"], "Los cuadros delimitadores localizan objetos y las máscaras permiten señalar los píxeles de cada región."),
+    q(43, "OCR", "¿Para qué utilizamos Tesseract junto con Python?", "Para reconocer y extraer texto de imágenes", ["Para identificar personas por su voz", "Para convertir fotografías en consultas SQL", "Para dibujar cajas alrededor de todos los objetos"], "El OCR convierte texto visible en caracteres que podemos procesar. Debemos revisar los resultados para encontrar posibles errores."),
+    q(44, "Detección de rostros", "¿Qué obtenemos al detectar rostros con YuNet?", "La ubicación de posibles rostros, puntos faciales y puntuaciones de confianza", ["El nombre confirmado de cada persona", "La identidad y ocupación de quienes aparecen", "Una garantía de que todas las caras fueron encontradas"], "YuNet permite localizar rostros. Debemos revisar falsos positivos y caras omitidas antes de utilizar las detecciones."),
+  ]
+},
   {
     id: 12,
     name: "Casa de la Inteligencia Suprema",
