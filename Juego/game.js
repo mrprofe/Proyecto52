@@ -253,9 +253,9 @@ const houses = [
     story: "Los caballeros descubren cómo las máquinas aprenden de sus experiencias, perfeccionan sus estrategias y generan nuevos contenidos. El verdadero poder consiste en comprender y explicar sus decisiones.",
     missions: [
       q(45, "Refuerzo", "¿Cómo aprende un agente mediante el aprendizaje por refuerzo?", "Interactuando con su entorno y recibiendo recompensas y penalizaciones", ["Memorizando respuestas únicamente", "Ignorando los resultados", "Eliminando las acciones"], "El aprendizaje por refuerzo permite mejorar decisiones mediante la experiencia."),
-      q(46, "Q-Learning", "¿Qué permite Deep Q-Learning?", "Estimar el valor de las acciones utilizando redes neuronales", ["Eliminar las recompensas", "Evitar el entrenamiento", "Seleccionar acciones siempre al azar"], "Deep Q-Learning utiliza redes neuronales para aproximar los valores Q."),
-      q(47, "GANs", "¿Cuáles son los dos componentes principales de una GAN?", "Un generador y un discriminador", ["Un agente y una recompensa", "Un filtro y una tabla", "Un clasificador y un servidor"], "El generador crea datos sintéticos y el discriminador intenta distinguirlos de los reales."),
-      q(48, "IA Explicable", "¿Cuál es el propósito de la Inteligencia Artificial Explicable?", "Comprender las predicciones y decisiones de los modelos", ["Ocultar los resultados", "Eliminar la supervisión humana", "Aumentar la complejidad"], "La IA explicable facilita la transparencia y comprensión de los resultados."),
+    //  q(46, "Q-Learning", "¿Qué permite Deep Q-Learning?", "Estimar el valor de las acciones utilizando redes neuronales", ["Eliminar las recompensas", "Evitar el entrenamiento", "Seleccionar acciones siempre al azar"], "Deep Q-Learning utiliza redes neuronales para aproximar los valores Q."),
+    //  q(47, "GANs", "¿Cuáles son los dos componentes principales de una GAN?", "Un generador y un discriminador", ["Un agente y una recompensa", "Un filtro y una tabla", "Un clasificador y un servidor"], "El generador crea datos sintéticos y el discriminador intenta distinguirlos de los reales."),
+    //  q(48, "IA Explicable", "¿Cuál es el propósito de la Inteligencia Artificial Explicable?", "Comprender las predicciones y decisiones de los modelos", ["Ocultar los resultados", "Eliminar la supervisión humana", "Aumentar la complejidad"], "La IA explicable facilita la transparencia y comprensión de los resultados."),
     ]
   },
   {
