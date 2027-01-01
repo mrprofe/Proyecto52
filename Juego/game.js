@@ -1,6 +1,6 @@
 const STORAGE_KEY = "proyecto52_caballeros_datos_v2";
-const PUBLISHED_MISSIONS = 44;
-const MAX_ENABLED_CHAPTER = 11;
+const PUBLISHED_MISSIONS = 45;
+const MAX_ENABLED_CHAPTER = 12;
 
 const EPISODE_URLS = {
   1: "https://youtu.be/8E3lHhg3xOQ",
